@@ -7,7 +7,7 @@
 
 
 
-This is the wiki for VScript, the Bash library tool.
+This is the wiki for VScript, the Bash library tool for accelerating your scripts.
 
 Here is a list of the things you will need the most.
 
